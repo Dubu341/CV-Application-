@@ -1,0 +1,23 @@
+body {
+  font-family: "Google Sans", sans-serif;
+}
+
+#root {
+  max-width: 900px;
+  margin: auto;
+  justify-self: center;
+}
+form section {
+  display: grid;
+  gap: 10px;
+}
+
+form section label {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+label:has(input:required) .label::after {
+  content: " *";
+  color: #c62828;
+}
