@@ -1,6 +1,6 @@
 const sections = [
   {
-    title: "General Info",
+    title: "Contact Info",
     fields: [
       {
         label: "First name: ",

@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
 body {
   font-family: "Google Sans", sans-serif;
 }
@@ -9,15 +13,38 @@ body {
 }
 form section {
   display: grid;
-  gap: 10px;
+  gap: 15px;
 }
-
+h2 {
+  margin-top: 20px;
+  margin-left: -15px;
+}
 form section label {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  gap: 10px;
 }
 
 label:has(input:required) .label::after {
   content: " *";
   color: #c62828;
+}
+
+input {
+  padding: 5px;
+}
+
+button {
+  display: flex;
+  justify-self: end;
+  margin-top: 15px;
+  padding: 5px;
+  width: 60px;
+  cursor: pointer;
+  justify-content: center;
+  font-size: 0.9rem;
+  color: rgb(60, 55, 110);
+  background-color: white;
+  border: 1px solid rgb(77, 75, 75);
+  border-radius: 4px;
 }
