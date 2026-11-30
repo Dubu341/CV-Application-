@@ -2,7 +2,7 @@ import { useState } from "react";
 import Input from "./components/Input.jsx";
 import "./styles/app.css";
 import sections from "./fields.js";
-
+console.log("hello!");
 export default function App() {
   const [isEditing, setIsEditing] = useState(true);
   const [info, setInfo] = useState({
