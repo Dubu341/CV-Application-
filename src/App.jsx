@@ -1,7 +1,6 @@
 import { useState } from "react";
-import "./App.css";
 import Input from "./components/Input.jsx";
-
+import "./styles/app.css";
 import sections from "./fields.js";
 
 export default function App() {
@@ -38,9 +37,10 @@ export default function App() {
 
           {section.fields.map(({ label, name, ...rest }) => (
             <label key={name}>
-              <span>{label}</span>
+              <span className="label">{label}</span>
               <Input
                 {...rest}
+                className="inputField"
                 name={name}
                 value={info[name]}
                 onChange={handleChange}
@@ -50,7 +50,9 @@ export default function App() {
           ))}
         </section>
       ))}
-      <button type="submit">{isEditing ? "Submit" : "Edit"} </button>
+      <button className="submitButton" type="submit">
+        {isEditing ? "Submit" : "Edit"}{" "}
+      </button>
     </form>
   );
 }
